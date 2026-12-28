@@ -1,0 +1,27 @@
+.card {
+    transition: 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    transform: translate(-5px);
+}
+
+h2 {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+.card i {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.navbar-nav .nav-link.active {
+    background-color: #0dcaf0;
+    color: #212529 !important;
+    font-weight: bold;
+    border-radius: 6px;
+}
